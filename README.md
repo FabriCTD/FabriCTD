@@ -3,7 +3,7 @@
 <div align="center">
 
 **Radioaficionado. Desarrollador de software, diseño web y proyectos independientes.**  
-*Custodio de antenas LU4HH Radio Club Córdoba*
+*Caballero de antenas LU4HH Radio Club Córdoba*
 
 [![Web](https://img.shields.io/badge/fabrictd.com-181717?style=flat&logo=globe&logoColor=white)](https://fabrictd.com)
 
