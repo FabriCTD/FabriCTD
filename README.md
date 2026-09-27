@@ -30,7 +30,7 @@
 * **Desarrollo de Software:** Aplicaciones de escritorio en Python, C, C++ y C# integradas con bases de datos locales y relacionales (SQLite, MySQL).
 * **Web & Frontend:** Interfaces con Astro y desarrollo frontend integrado con Supabase.
 * **Entorno y Herramientas:** Desarrollo con VS Code, Claude Code, Antigravity IDE y utilidades propias.
-* **Intereses & Enfoque:** Ciberseguridad, redes, arquitecturas P2P, servidores, centros de datos e infraestructura de IA. Futuro aspirante a [Ingeniería en Sistemas de Información (UTN FRC)](https://www.frc.utn.edu.ar/carreras/ingenieria-en-sistemas-de-informacion/).
+* **Intereses & Enfoque:** Ciberseguridad, redes, arquitecturas P2P, servidores, centros de datos e infraestructura de IA.
 * **Pasatiempos:** Radioafición (principal), música, física, química e ingeniería nuclear.
 
 ---
