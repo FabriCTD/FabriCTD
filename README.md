@@ -61,7 +61,7 @@ Fuera del desarrollo, me gustan la meteorología, especialmente las tormentas se
 ### [FabriCTD Tools](https://fabrictd.com)
 Una colección de herramientas online para distintas tareas y necesidades.
 
-### DolarCTD
+### [DolarCTD](https://dolarctd.fabrictd.com) (**No mas actualizaciones**)
 Un proyecto relacionado con la consulta y el seguimiento de cotizaciones del dólar.
 
 ## Contacto
