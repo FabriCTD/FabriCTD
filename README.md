@@ -5,8 +5,8 @@
 **Radioaficionado y desarrollador de software.**  
 Córdoba, Argentina · LU4HH Radio Club Córdoba
 
-[![Web](https://img.shields.io/badge/Web-fabrictd.com-0F1B21?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fabrictd.com)
-[![Correo](https://img.shields.io/badge/Correo-fabrizio%40ganyant.com-0F1B21?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fabrizio@ganyant.com)
+[![Web](https://img.shields.io/badge/Web-lu1hpf.com-0F1B21?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lu1hpf.com)
+[![Correo](https://img.shields.io/badge/Correo-fabrizio%40ganyant.com-0F1B21?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contacto@lu1hpf.com)
 
 </div>
 
